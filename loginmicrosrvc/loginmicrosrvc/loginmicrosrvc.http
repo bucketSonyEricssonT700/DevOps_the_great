@@ -1,0 +1,6 @@
+@loginmicrosrvc_HostAddress = http://localhost:5277
+
+GET {{loginmicrosrvc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
